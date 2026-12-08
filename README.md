@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/SaiManikanta089/leetcode/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/SaiManikanta089/leetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/SaiManikanta089/leetcode/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/SaiManikanta089/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
@@ -73,6 +74,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/SaiManikanta089/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/SaiManikanta089/leetcode/tree/master/0015-3sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SaiManikanta089/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/SaiManikanta089/leetcode/tree/master/0125-valid-palindrome) |
@@ -251,6 +253,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/SaiManikanta089/leetcode/tree/master/0011-container-with-most-water) |
 | [0649-dota2-senate](https://github.com/SaiManikanta089/leetcode/tree/master/0649-dota2-senate) |
 ## Divide and Conquer
 |  |
