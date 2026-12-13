@@ -30,6 +30,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/SaiManikanta089/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1920-build-array-from-permutation](https://github.com/SaiManikanta089/leetcode/tree/master/1920-build-array-from-permutation) |
 | [2073-time-needed-to-buy-tickets](https://github.com/SaiManikanta089/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
+| [2574-left-and-right-sum-differences](https://github.com/SaiManikanta089/leetcode/tree/master/2574-left-and-right-sum-differences) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/SaiManikanta089/leetcode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/SaiManikanta089/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## String
@@ -184,6 +185,7 @@
 | [0238-product-of-array-except-self](https://github.com/SaiManikanta089/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/SaiManikanta089/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/SaiManikanta089/leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [2574-left-and-right-sum-differences](https://github.com/SaiManikanta089/leetcode/tree/master/2574-left-and-right-sum-differences) |
 ## Matrix
 |  |
 | ------- |
