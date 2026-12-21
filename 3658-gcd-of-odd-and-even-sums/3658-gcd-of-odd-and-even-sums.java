@@ -14,20 +14,19 @@ class Demo
 }
 class Solution {
     public int gcdOfOddEvenSums(int n) {
-        int oddSum=1,evenSum=2;
+        int oddSum=0,evenSum=0;
         int oddCount=0,evenCount=0;
         int odd=1,even=2;
-        while(oddCount<n-1)
+        for(int i=1;i<=n*2;i++)
         {
-            odd+=2;
-            oddSum=oddSum+odd;
-            oddCount++;
-        }
-         while(evenCount<n-1)
-        {
-            even+=2;
-            evenSum+=even;
-            evenCount++;
+            if(i%2==0)
+            {
+                evenSum+=i;
+            }
+            else
+            {
+                oddSum+=i;
+            }
         }
         return Demo.gcd(oddSum,evenSum);
     }
