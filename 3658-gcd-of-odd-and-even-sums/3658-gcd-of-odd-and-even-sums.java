@@ -16,17 +16,17 @@ class Solution {
     public int gcdOfOddEvenSums(int n) {
         int oddSum=1,evenSum=2;
         int oddCount=0,evenCount=0;
-        int a=1,b=2;
+        int odd=1,even=2;
         while(oddCount<n-1)
         {
-            a+=2;
-            oddSum=oddSum+a;
+            odd+=2;
+            oddSum=oddSum+odd;
             oddCount++;
         }
          while(evenCount<n-1)
         {
-            b+=2;
-            evenSum+=b;
+            even+=2;
+            evenSum+=even;
             evenCount++;
         }
         return Demo.gcd(oddSum,evenSum);
