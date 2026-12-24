@@ -59,6 +59,7 @@
 | [0796-rotate-string](https://github.com/SaiManikanta089/leetcode/tree/master/0796-rotate-string) |
 | [0844-backspace-string-compare](https://github.com/SaiManikanta089/leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/SaiManikanta089/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/SaiManikanta089/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2390-removing-stars-from-a-string](https://github.com/SaiManikanta089/leetcode/tree/master/2390-removing-stars-from-a-string) |
 ## Trie
 |  |
