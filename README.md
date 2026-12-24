@@ -36,6 +36,7 @@
 | [2574-left-and-right-sum-differences](https://github.com/SaiManikanta089/leetcode/tree/master/2574-left-and-right-sum-differences) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/SaiManikanta089/leetcode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/SaiManikanta089/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/SaiManikanta089/leetcode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3925-concatenate-array-with-reverse](https://github.com/SaiManikanta089/leetcode/tree/master/3925-concatenate-array-with-reverse) |
 ## String
 |  |
@@ -158,6 +159,7 @@
 | [1512-number-of-good-pairs](https://github.com/SaiManikanta089/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/SaiManikanta089/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/SaiManikanta089/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/SaiManikanta089/leetcode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/SaiManikanta089/leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/SaiManikanta089/leetcode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/SaiManikanta089/leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
