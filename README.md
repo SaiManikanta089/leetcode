@@ -65,6 +65,7 @@
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/SaiManikanta089/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/SaiManikanta089/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2390-removing-stars-from-a-string](https://github.com/SaiManikanta089/leetcode/tree/master/2390-removing-stars-from-a-string) |
+| [3894-traffic-signal-color](https://github.com/SaiManikanta089/leetcode/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -172,6 +173,7 @@
 | [3658-gcd-of-odd-and-even-sums](https://github.com/SaiManikanta089/leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/SaiManikanta089/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/SaiManikanta089/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/SaiManikanta089/leetcode/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/SaiManikanta089/leetcode/tree/master/3945-digit-frequency-score) |
 ## Simulation
 |  |
@@ -186,6 +188,7 @@
 | [2073-time-needed-to-buy-tickets](https://github.com/SaiManikanta089/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2390-removing-stars-from-a-string](https://github.com/SaiManikanta089/leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/SaiManikanta089/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/SaiManikanta089/leetcode/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/SaiManikanta089/leetcode/tree/master/3925-concatenate-array-with-reverse) |
 ## Queue
 |  |
