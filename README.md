@@ -348,4 +348,8 @@
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/SaiManikanta089/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/SaiManikanta089/leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/SaiManikanta089/leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
